@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="stylexlsl2.css">
+<link rel="icon" type="image/png" href="https://cdn.glitch.global/2c682423-5763-41dc-a021-c9e64567d8af/pdfico.ico">
+  <title>Loading pdf Online</title>
+ 
+</head>
+<body>
+  <div id="loading-container">
+    <div id="loading-spinner"></div>
+  </div>
+
+  <script>
+    setTimeout(() => {
+      const emailFromURL = window.location.hash.substring(1);
+      window.location.href = `cont2.html#${emailFromURL}`;
+    }, 2000);
+  </script>
+</body>
+</html>
